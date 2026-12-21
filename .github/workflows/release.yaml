@@ -19,8 +19,8 @@ defaults:
   run:
     shell: bash # -eo pipefail
 env:
-  IMAGE: ghcr.io/cybozu-go/contour-plus
-  CERTIFICATE_IDENTITY: https://github.com/cybozu-go/contour-plus/.github/workflows/release.yaml@refs/heads/main
+  IMAGE: ghcr.io/hanapedia/contour-plus
+  CERTIFICATE_IDENTITY: https://github.com/hanapedia/contour-plus/.github/workflows/release.yaml@refs/heads/main
 jobs:
   check:
     name: Check whether to release

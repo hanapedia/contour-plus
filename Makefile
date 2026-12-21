@@ -16,7 +16,7 @@ HELM := $(shell aqua which helm)
 GOLANGCI_LINT := $(shell aqua which golangci-lint)
 
 # Image URL to use all building/pushing image targets
-IMG ?= ghcr.io/cybozu-go/contour-plus:latest
+IMG ?= ghcr.io/hanapedia/contour-plus:latest
 
 # Set the shell used to bash for better error handling.
 SHELL = /bin/bash
